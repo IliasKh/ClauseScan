@@ -122,9 +122,12 @@ Tests : `python -m pytest tests`
 - **Privacy**: excerpts are sent to an external API; in a real setting, use a local LLM (e.g. via Ollama).
 - **Ideas**: passage reranking, hybrid (keyword + semantic) search, extension to other regulatory documents (OPCI/FPCT funds…), automatic contract comparison.
 
+## Licence
+
+MIT, voir [LICENSE](LICENSE).
 
 ## Author
 
-**Ilias**, engineering student at ENIAD Berkane (Artificial Intelligence & Digital).
-**LinkedIn:** https://www.linkedin.com/in/ilias-khalifi-b274a4269/
-**Email:** khalias2004@gmail.com
+- **Ilias Khalifi** — engineering student at ENIAD Berkane (Artificial Intelligence & Digital).
+- **LinkedIn:** https://www.linkedin.com/in/ilias-khalifi-b274a4269/
+- **Email:** khalias2004@gmail.com

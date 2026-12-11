@@ -144,8 +144,12 @@ Tests : `python -m pytest tests`
 - **Confidentialité** : les extraits sont envoyés à une API externe ; en contexte réel, utiliser un LLM local (par exemple via Ollama).
 - **Pistes** : reranking des passages, recherche hybride (mots-clés + sémantique), extension à d'autres documents réglementaires (fonds OPCI, FPCT…), comparaison automatique entre contrats.
 
+## Licence
+
+MIT, voir [LICENSE](LICENSE).
+
 ## Auteur
 
-**Ilias** — élève ingénieur, ENIAD Berkane (Intelligence Artificielle et Digital).
-**LinkedIn:** https://www.linkedin.com/in/ilias-khalifi-b274a4269/
-**Email:** khalias2004@gmail.com
+- **Ilias Khalifi** — élève ingénieur, ENIAD Berkane (Intelligence Artificielle et Digital).
+- **LinkedIn:** https://www.linkedin.com/in/ilias-khalifi-b274a4269/
+- **Email:** khalias2004@gmail.com
