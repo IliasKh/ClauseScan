@@ -124,7 +124,7 @@ Tests : `python -m pytest tests`
 
 ## Licence
 
-MIT, voir [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE).
 
 ## Author
 
